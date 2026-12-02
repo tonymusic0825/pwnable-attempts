@@ -92,6 +92,7 @@ The program turns the first command-line argument into an integer, subtracts `0x
 3. Typing `LETMEWIN` and pressing Enter fills `buf` with `"LETMEWIN\n"`, so the `strcmp` check passes and the program prints the flag.
 
 <p align="right"><sub><a href="#pwnablekr">Back to top</a></sub></p>
+
 ---
 
 ### collision
@@ -140,6 +141,7 @@ We can see that as long as `hashcode == check_password( argv[1] )` we can access
    * `./col $(python2 -c 'print "\x01"*16 + "\xe8\x05\xd9\x1d"')`
 
 <p align="right"><sub><a href="#pwnablekr">Back to top</a></sub></p>
+
 ---
 
 ### bof
@@ -180,4 +182,5 @@ We need to find the position of `overflowme` and `key` and smash the stack.
    * Note that I feed `0xcafebabe` backwards due to little-endian
 
 <p align="right"><sub><a href="#pwnablekr">Back to top</a></sub></p>
+
 ---
